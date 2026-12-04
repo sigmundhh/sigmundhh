@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 
 
-Hi! I am a AI Research Engineer at mimic robotics.
+Hi! I am a Senior Research Scientist at Sereact.
 
 I was previously a PhD candidate at NTNU, specializing in robotics and machine learning. I love to work with motivated teams on engaging projects. I have valuable experience from Vortex NTNU, Shift Hyperloop and an academic exhange to ETH Zürich.
 
